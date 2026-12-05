@@ -194,8 +194,8 @@
             "RestaurantHero1": {
               "id": "home",
               "label": "Wood-fire kitchen & bar",
-              "titleTop": "Fire-kissed flavours,",
-              "titleAccent": "made to be shared",
+              "titleTop": "Cooked over fire,",
+              "titleAccent": "loved by everyone",
               "description": "Modern Indian plates cooked over oak and charcoal, slow curries, breads straight from the tandoor and cocktails poured with a story. Gather your people, we’ll light the fire.",
               "primaryButton": {
                 "text": "Book a Table",
