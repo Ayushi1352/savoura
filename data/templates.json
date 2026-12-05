@@ -1,0 +1,957 @@
+{
+  "common": {
+    "theme": {
+      "fonts": {
+        "primary": "var(--font-jakarta)",
+        "display": "var(--font-fraunces)"
+      }
+    },
+    "metadata": {
+      "title": "Savoura | Wood-fire Kitchen & Bar — Modern Indian Dining",
+      "description": "Savoura is a wood-fire kitchen and bar serving modern Indian plates, tandoor grills and wood-fired pizza, with private dining, celebrations and catering. Book your table today.",
+      "lang": "en"
+    },
+    "company": {
+      "logo": "/images/savoura-logo.png",
+      "logoAlt": "Savoura Kitchen & Bar",
+      "logoWidth": 1084,
+      "logoHeight": 304,
+      "contactItems": [
+        {
+          "id": "phone",
+          "icon": "PiPhone",
+          "title": "Reservations",
+          "lines": [
+            "+1 0000000000"
+          ],
+          "url": "tel:+10000000000"
+        },
+        {
+          "id": "email",
+          "icon": "PiEnvelopeSimple",
+          "title": "Email Us",
+          "lines": [
+            "info@xyz.com"
+          ],
+          "url": "mailto:info@xyz.com"
+        },
+        {
+          "id": "address",
+          "icon": "PiMapPin",
+          "title": "Find Us",
+          "lines": [
+            "123 Main Street,",
+            "New York, NY 10001"
+          ],
+          "url": "https://www.google.com/maps/search/?api=1&query=123+Main+Street+New+York+NY+10001"
+        },
+        {
+          "id": "hours",
+          "icon": "PiClock",
+          "title": "Opening Hours",
+          "lines": [
+            "Mon–Thu: 12 noon–11pm",
+            "Fri–Sun: 12 noon–12 midnight"
+          ]
+        }
+      ]
+    },
+    "Footer": {
+      "description": "A wood-fire kitchen and bar where Indian spices meet live fire. Seasonal plates, slow-cooked curries and fresh bread from the oven, made to be shared.",
+      "socialLabel": "Follow Savoura",
+      "socialLinks": [
+        {
+          "id": "instagram",
+          "icon": "PiInstagramLogo",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": "facebook",
+          "icon": "PiFacebookLogo",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/"
+        },
+        {
+          "id": "youtube",
+          "icon": "PiYoutubeLogo",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/"
+        },
+        {
+          "id": "whatsapp",
+          "icon": "PiWhatsappLogo",
+          "label": "WhatsApp",
+          "url": "https://wa.me/10000000000"
+        }
+      ],
+      "linkGroups": [
+        {
+          "id": "explore",
+          "title": "Explore",
+          "linkIds": [
+            "home",
+            "about",
+            "menu",
+            "popular",
+            "why"
+          ]
+        },
+        {
+          "id": "visit",
+          "title": "Plan a Visit",
+          "linkIds": [
+            "events",
+            "testimonials",
+            "faq",
+            "#contact"
+          ]
+        }
+      ],
+      "contactTitle": "Visit Us",
+      "contactIds": [
+        "phone",
+        "email",
+        "address"
+      ],
+      "copyrightText": "© {year} Savoura Kitchen & Bar. All Rights Reserved. Powered by {poweredBy}.",
+      "poweredBy": {
+        "label": "Lestow",
+        "url": "https://lestow.com/"
+      }
+    },
+    "NotFound": {
+      "code": "404",
+      "label": "Page not found",
+      "titleTop": "This table",
+      "titleAccent": "isn’t on our floor plan",
+      "description": "The page you are looking for has moved or never existed. Head back to the home page and we will find you a better seat.",
+      "buttonText": "Back to Home",
+      "buttonUrl": "/"
+    }
+  },
+  "categories": {
+    "Restaurant": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "RestaurantHeader1": {
+              "logoUrl": "/",
+              "homeLabel": "Savoura — back to top",
+              "navLinks": [
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "about",
+                  "label": "About",
+                  "url": "#about"
+                },
+                {
+                  "id": "menu",
+                  "label": "Menu",
+                  "url": "#menu"
+                },
+                {
+                  "id": "popular",
+                  "label": "Popular",
+                  "url": "#popular"
+                },
+                {
+                  "id": "why",
+                  "label": "Why Us",
+                  "url": "#why"
+                },
+                {
+                  "id": "events",
+                  "label": "Events",
+                  "url": "#events"
+                },
+                {
+                  "id": "testimonials",
+                  "label": "Reviews",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "faq",
+                  "label": "FAQ",
+                  "url": "#faq"
+                }
+              ],
+              "buttonText": "Book a Table",
+              "buttonUrl": "#contact",
+              "mainNavLabel": "Main",
+              "mobileNavLabel": "Mobile",
+              "openMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "RestaurantHero1": {
+              "id": "home",
+              "label": "Wood-fire kitchen & bar",
+              "titleTop": "Fire-kissed flavours,",
+              "titleAccent": "made to be shared",
+              "description": "Modern Indian plates cooked over oak and charcoal, slow curries, breads straight from the tandoor and cocktails poured with a story. Gather your people, we’ll light the fire.",
+              "primaryButton": {
+                "text": "Book a Table",
+                "url": "#contact"
+              },
+              "secondaryButton": {
+                "text": "Explore the Menu",
+                "url": "#menu"
+              },
+              "badge": {
+                "icon": "PiFlameFill",
+                "label": "Wood-fired • Seasonal • Made to share"
+              },
+              "highlights": [
+                {
+                  "id": "open",
+                  "icon": "PiClock",
+                  "title": "Open every day",
+                  "text": "Lunch & dinner, 12 noon to 11pm"
+                },
+                {
+                  "id": "fire",
+                  "icon": "PiCampfire",
+                  "title": "Live-fire cooking",
+                  "text": "Oak oven, tandoor & charcoal grill"
+                },
+                {
+                  "id": "rated",
+                  "icon": "PiStarFill",
+                  "title": "Rated 4.9 by diners",
+                  "text": "From 2,400+ reviews online"
+                }
+              ],
+              "image": "/images/hero-shared-table.webp",
+              "imageAlt": "A dark table set with shared plates of grilled lamb, crisp kebabs, salad and chutneys seen from above"
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "RestaurantAbout1": {
+              "id": "about",
+              "label": "Our Story",
+              "titleTop": "A kitchen built",
+              "titleAccent": "around the fire",
+              "description": "Savoura started as a weekend supper club around one wood oven. Today our chefs still cook the way we began: whole spices toasted by hand, breads slapped into the tandoor and every plate finished over a live flame.",
+              "quote": {
+                "text": "We cook the food we grew up with, then let the fire add the story.",
+                "name": "Chef Arjun Mehra",
+                "role": "Founder & Head Chef"
+              },
+              "stats": [
+                {
+                  "id": "dishes",
+                  "value": "60+",
+                  "label": "Menu dishes"
+                },
+                {
+                  "id": "chefs",
+                  "value": "18",
+                  "label": "Expert chefs"
+                },
+                {
+                  "id": "guests",
+                  "value": "120k",
+                  "label": "Happy guests"
+                }
+              ],
+              "badge": {
+                "icon": "PiChefHat",
+                "value": "12+",
+                "label": "Years of fire & flavour"
+              },
+              "primaryImage": "/images/about-chef-pass.webp",
+              "primaryImageAlt": "A chef in a dark apron plating a dish under warm copper lamps at the kitchen pass",
+              "secondaryImage": "/images/about-plating.webp",
+              "secondaryImageAlt": "A chef’s hand placing grilled asparagus on a row of handmade ceramic plates"
+            }
+          }
+        },
+        "Menu": {
+          "variants": {
+            "RestaurantMenu1": {
+              "id": "menu",
+              "label": "Our Menu",
+              "titleTop": "Something for every",
+              "titleAccent": "kind of appetite",
+              "description": "From crisp small plates to slow-cooked mains and wood-fired pizza, all made in our kitchen every day with seasonal produce.",
+              "filterLabel": "Menu categories",
+              "tags": [
+                {
+                  "id": "veg",
+                  "label": "Veg"
+                },
+                {
+                  "id": "spicy",
+                  "label": "Spicy"
+                },
+                {
+                  "id": "chef",
+                  "label": "Chef’s pick"
+                }
+              ],
+              "note": "All prices in ₹ and inclusive of taxes. Tell us about any allergies and our chefs will adapt your dish.",
+              "categories": [
+                {
+                  "id": "small-plates",
+                  "title": "Small Plates",
+                  "text": "Crisp, tangy and made for sharing",
+                  "image": "/images/menu-small-plates.webp",
+                  "imageAlt": "Golden samosas on a wooden board with a green chilli and pomegranate seeds",
+                  "items": [
+                    {
+                      "id": "samosa",
+                      "title": "Smoked Potato Samosa",
+                      "text": "Flaky pastry, spiced potato and peas, tamarind & mint chutney.",
+                      "price": "₹249",
+                      "tags": [
+                        "veg"
+                      ]
+                    },
+                    {
+                      "id": "chaat",
+                      "title": "Crispy Spinach Chaat",
+                      "text": "Fried baby spinach, sweet yoghurt, date chutney and pomegranate.",
+                      "price": "₹279",
+                      "tags": [
+                        "veg",
+                        "chef"
+                      ]
+                    },
+                    {
+                      "id": "prawns",
+                      "title": "Chilli Garlic Prawns",
+                      "text": "Tiger prawns tossed in a wok with red chilli, garlic and curry leaf.",
+                      "price": "₹549",
+                      "tags": [
+                        "spicy"
+                      ]
+                    },
+                    {
+                      "id": "galouti",
+                      "title": "Lamb Galouti Kebab",
+                      "text": "Melt-in-the-mouth lamb patties on saffron ulte tawa paratha.",
+                      "price": "₹499",
+                      "tags": []
+                    }
+                  ]
+                },
+                {
+                  "id": "tandoor",
+                  "title": "Tandoor & Grill",
+                  "text": "Charred over charcoal and live flame",
+                  "image": "/images/menu-tandoor.webp",
+                  "imageAlt": "Tandoori chicken legs with deep red charred marinade on a dark plate",
+                  "items": [
+                    {
+                      "id": "tandoori-chicken",
+                      "title": "Tandoori Chicken",
+                      "text": "Half chicken in a 24-hour yoghurt and Kashmiri chilli marinade.",
+                      "price": "₹549",
+                      "tags": [
+                        "chef"
+                      ]
+                    },
+                    {
+                      "id": "paneer-tikka",
+                      "title": "Achari Paneer Tikka",
+                      "text": "Cottage cheese in pickling spices, peppers and onion, from the tandoor.",
+                      "price": "₹429",
+                      "tags": [
+                        "veg"
+                      ]
+                    },
+                    {
+                      "id": "seekh",
+                      "title": "Mutton Seekh Kebab",
+                      "text": "Minced mutton with ginger and green chilli, grilled on skewers.",
+                      "price": "₹529",
+                      "tags": [
+                        "spicy"
+                      ]
+                    },
+                    {
+                      "id": "fish-tikka",
+                      "title": "Ajwain Fish Tikka",
+                      "text": "Basa fillet in carom seed and mustard, finished with lemon butter.",
+                      "price": "₹569",
+                      "tags": []
+                    }
+                  ]
+                },
+                {
+                  "id": "mains",
+                  "title": "Curries & Biryani",
+                  "text": "Slow-cooked, rich and comforting",
+                  "image": "/images/menu-mains.webp",
+                  "imageAlt": "A plate of fragrant chicken biryani with saffron rice, mint and sliced cucumber",
+                  "items": [
+                    {
+                      "id": "butter-chicken",
+                      "title": "Wood-fire Butter Chicken",
+                      "text": "Smoky tandoori chicken in a silky tomato, butter and fenugreek gravy.",
+                      "price": "₹599",
+                      "tags": [
+                        "chef"
+                      ]
+                    },
+                    {
+                      "id": "biryani",
+                      "title": "Dum Chicken Biryani",
+                      "text": "Aged basmati and chicken sealed and slow-cooked with saffron and mint.",
+                      "price": "₹629",
+                      "tags": []
+                    },
+                    {
+                      "id": "dal",
+                      "title": "Dal Savoura",
+                      "text": "Black lentils simmered overnight on the embers with cream and butter.",
+                      "price": "₹399",
+                      "tags": [
+                        "veg"
+                      ]
+                    },
+                    {
+                      "id": "laal-maas",
+                      "title": "Laal Maas",
+                      "text": "Rajasthani mutton curry with fiery mathania chillies and smoked ghee.",
+                      "price": "₹689",
+                      "tags": [
+                        "spicy"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "pizza",
+                  "title": "Wood-fired Pizza",
+                  "text": "Blistered in our 450° oak oven",
+                  "image": "/images/menu-pizza.webp",
+                  "imageAlt": "A wood-fired margherita pizza with a blistered crust, melted mozzarella and basil leaves",
+                  "items": [
+                    {
+                      "id": "margherita",
+                      "title": "Classic Margherita",
+                      "text": "San Marzano tomato, fior di latte, fresh basil and olive oil.",
+                      "price": "₹449",
+                      "tags": [
+                        "veg"
+                      ]
+                    },
+                    {
+                      "id": "tikka-pizza",
+                      "title": "Chicken Tikka Pizza",
+                      "text": "Tandoori chicken, pickled onion, green chilli and coriander chutney.",
+                      "price": "₹549",
+                      "tags": [
+                        "chef"
+                      ]
+                    },
+                    {
+                      "id": "paneer-pizza",
+                      "title": "Makhani Paneer Pizza",
+                      "text": "Butter masala base, smoked paneer, peppers and fresh mozzarella.",
+                      "price": "₹499",
+                      "tags": [
+                        "veg"
+                      ]
+                    },
+                    {
+                      "id": "diavola",
+                      "title": "Bhut Jolokia Diavola",
+                      "text": "Spicy chicken salami, ghost chilli honey and charred peppers.",
+                      "price": "₹579",
+                      "tags": [
+                        "spicy"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "desserts",
+                  "title": "Desserts",
+                  "text": "A sweet finish, made in-house",
+                  "image": "/images/menu-desserts.webp",
+                  "imageAlt": "A slice of layered raspberry cream cake topped with fresh raspberries on a dark plate",
+                  "items": [
+                    {
+                      "id": "kulfi",
+                      "title": "Pistachio Malai Kulfi",
+                      "text": "Slow-reduced milk with pistachio, rose and a falooda crumb.",
+                      "price": "₹279",
+                      "tags": [
+                        "veg"
+                      ]
+                    },
+                    {
+                      "id": "gulab-jamun",
+                      "title": "Warm Gulab Jamun",
+                      "text": "Soft milk dumplings in cardamom syrup with vanilla bean ice cream.",
+                      "price": "₹249",
+                      "tags": [
+                        "veg"
+                      ]
+                    },
+                    {
+                      "id": "raspberry-cake",
+                      "title": "Raspberry Rose Cake",
+                      "text": "Sponge layered with rose cream and fresh raspberries.",
+                      "price": "₹329",
+                      "tags": [
+                        "veg",
+                        "chef"
+                      ]
+                    },
+                    {
+                      "id": "chocolate",
+                      "title": "Smoked Chocolate Pot",
+                      "text": "Dark chocolate ganache, wood-smoked sea salt and chikki crunch.",
+                      "price": "₹349",
+                      "tags": [
+                        "veg"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "drinks",
+                  "title": "Bar & Drinks",
+                  "text": "Craft cocktails and house coolers",
+                  "image": "/images/menu-drinks.webp",
+                  "imageAlt": "An amber cocktail with a dried orange wheel and rosemary in a glass on a dark bar",
+                  "items": [
+                    {
+                      "id": "smoked-old-fashioned",
+                      "title": "Smoked Old Fashioned",
+                      "text": "Bourbon, jaggery syrup and orange bitters under oak smoke.",
+                      "price": "₹649",
+                      "tags": [
+                        "chef"
+                      ]
+                    },
+                    {
+                      "id": "kokum-cooler",
+                      "title": "Kokum Cooler",
+                      "text": "Kokum, ginger and soda with a pinch of black salt.",
+                      "price": "₹229",
+                      "tags": []
+                    },
+                    {
+                      "id": "masala-margarita",
+                      "title": "Masala Margarita",
+                      "text": "Tequila, lime and orange liqueur with a chilli salt rim.",
+                      "price": "₹599",
+                      "tags": [
+                        "spicy"
+                      ]
+                    },
+                    {
+                      "id": "mango-lassi",
+                      "title": "Alphonso Mango Lassi",
+                      "text": "Thick yoghurt blended with Alphonso mango and cardamom.",
+                      "price": "₹199",
+                      "tags": []
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "Popular": {
+          "variants": {
+            "RestaurantPopular1": {
+              "id": "popular",
+              "label": "Popular Dishes",
+              "titleTop": "The plates our guests",
+              "titleAccent": "come back for",
+              "description": "Four dishes that tell our story best. Ask your server for the pairing our bar team has picked for each one.",
+              "buttonText": "Reserve to Taste",
+              "buttonUrl": "#contact",
+              "items": [
+                {
+                  "id": "steak",
+                  "tag": "Most loved",
+                  "title": "Ember Steak & Masala Fries",
+                  "text": "Grass-fed tenderloin seared over oak, with masala fries and a green peppercorn jus.",
+                  "price": "₹1,149",
+                  "image": "/images/popular-steak-frites.webp",
+                  "imageAlt": "Sliced grilled steak beside crisp fries tossed with herbs on a white plate"
+                },
+                {
+                  "id": "butter-chicken",
+                  "tag": "Since day one",
+                  "title": "Wood-fire Butter Chicken",
+                  "text": "Smoky chicken tikka in our silky makhani gravy with garlic naan.",
+                  "price": "₹599",
+                  "image": "/images/popular-butter-chicken.webp",
+                  "imageAlt": "Butter chicken in a rich orange gravy with a blistered naan on a white plate"
+                },
+                {
+                  "id": "paneer",
+                  "tag": "Veg favourite",
+                  "title": "Kadhai Paneer",
+                  "text": "Paneer, peppers and fresh basil in a hand-pounded kadhai masala.",
+                  "price": "₹479",
+                  "image": "/images/popular-paneer-tikka.webp",
+                  "imageAlt": "Kadhai paneer with peppers and basil leaves in a black iron pan"
+                },
+                {
+                  "id": "pav-bhaji",
+                  "tag": "Street classic",
+                  "title": "Tandoor Pav Bhaji",
+                  "text": "Buttery mashed vegetable bhaji with soft pav toasted in the tandoor.",
+                  "price": "₹349",
+                  "image": "/images/popular-pav-bhaji.webp",
+                  "imageAlt": "A ring of soft buttered pav buns around a bowl of spiced bhaji topped with onion"
+                }
+              ]
+            }
+          }
+        },
+        "Why": {
+          "variants": {
+            "RestaurantWhy1": {
+              "id": "why",
+              "label": "Why Choose Us",
+              "titleTop": "More than a meal,",
+              "titleAccent": "an evening to remember",
+              "description": "Good food is only half of it. Here is what makes an evening at Savoura feel special from the first bite to the last.",
+              "items": [
+                {
+                  "id": "fresh",
+                  "icon": "PiLeaf",
+                  "title": "Fresh every morning",
+                  "text": "Vegetables, herbs and meat arrive daily from farms we know by name."
+                },
+                {
+                  "id": "fire",
+                  "icon": "PiCampfire",
+                  "title": "Cooked over live fire",
+                  "text": "Oak, charcoal and tandoor give every plate its deep, smoky flavour."
+                },
+                {
+                  "id": "spices",
+                  "icon": "PiBowlSteam",
+                  "title": "Spices ground in-house",
+                  "text": "Our masalas are toasted and hand-ground in small batches each week."
+                },
+                {
+                  "id": "service",
+                  "icon": "PiHandHeart",
+                  "title": "Warm, attentive service",
+                  "text": "A team that remembers your favourite table and your favourite drink."
+                }
+              ],
+              "image": "/images/why-fire-kitchen.webp",
+              "imageAlt": "A chef tossing a pan over a tall burst of flame in a busy restaurant kitchen"
+            }
+          }
+        },
+        "Events": {
+          "variants": {
+            "RestaurantEvents1": {
+              "id": "events",
+              "label": "Dining & Events",
+              "titleTop": "Every occasion,",
+              "titleAccent": "beautifully hosted",
+              "description": "From an intimate dinner for two to a wedding feast for three hundred, our events team plans the menu, the table and every little detail.",
+              "capacityLabel": "Guests",
+              "detailsText": "Plan this event",
+              "detailsUrl": "#contact",
+              "items": [
+                {
+                  "id": "private-dining",
+                  "icon": "PiWine",
+                  "title": "Private Dining",
+                  "text": "A candle-lit private room with a set tasting menu and a dedicated host.",
+                  "capacity": "8 – 40",
+                  "image": "/images/event-private-dining.webp",
+                  "imageAlt": "A long dining table laid with wine glasses and white napkins in a softly lit room"
+                },
+                {
+                  "id": "celebrations",
+                  "icon": "PiChampagne",
+                  "title": "Celebrations",
+                  "text": "Birthdays, anniversaries and engagements with a custom cake and décor.",
+                  "capacity": "20 – 120",
+                  "image": "/images/event-celebrations.webp",
+                  "imageAlt": "Friends raising glasses of red and white wine in a toast"
+                },
+                {
+                  "id": "catering",
+                  "icon": "PiCookingPot",
+                  "title": "Outdoor Catering",
+                  "text": "Live tandoor and grill counters for weddings and office parties.",
+                  "capacity": "50 – 300",
+                  "image": "/images/event-catering.webp",
+                  "imageAlt": "A catering buffet with shining chafing dishes of food and white flowers"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "RestaurantTestimonials1": {
+              "id": "testimonials",
+              "label": "Guest Reviews",
+              "titleTop": "Kind words from",
+              "titleAccent": "our happy guests",
+              "ratingLabel": "{stars} out of 5 stars",
+              "dishLabel": "Loved",
+              "previousLabel": "Previous review",
+              "nextLabel": "Next review",
+              "showLabel": "Show the review by {name}",
+              "items": [
+                {
+                  "id": "ananya",
+                  "quote": "The butter chicken has a smoky depth I have never tasted anywhere else, and the naan arrives blistered and hot. Our anniversary dinner felt truly special.",
+                  "name": "Ananya Sharma",
+                  "role": "Anniversary dinner",
+                  "dish": "Wood-fire Butter Chicken",
+                  "stars": 5,
+                  "image": "/images/review-ananya.webp",
+                  "imageAlt": "Ananya Sharma smiling, wearing a red top"
+                },
+                {
+                  "id": "rohan",
+                  "quote": "We booked the private room for twenty-five people. The team planned the whole menu with us, and every guest still talks about the galouti kebabs.",
+                  "name": "Rohan Kapoor",
+                  "role": "Office party host",
+                  "dish": "Lamb Galouti Kebab",
+                  "stars": 5,
+                  "image": "/images/review-rohan.webp",
+                  "imageAlt": "Rohan Kapoor smiling, in a white t-shirt"
+                },
+                {
+                  "id": "meera",
+                  "quote": "As a vegetarian I usually get two options. Here I wanted to order half the menu. The spinach chaat and kadhai paneer were outstanding.",
+                  "name": "Meera Iyer",
+                  "role": "Regular guest",
+                  "dish": "Crispy Spinach Chaat",
+                  "stars": 5,
+                  "image": "/images/review-meera.webp",
+                  "imageAlt": "Meera Iyer with short auburn hair, by a lake"
+                },
+                {
+                  "id": "kabir",
+                  "quote": "Great cocktails, warm service and a steak cooked exactly right. The smoked old fashioned is worth the visit on its own.",
+                  "name": "Kabir Malhotra",
+                  "role": "Dinner with friends",
+                  "dish": "Ember Steak & Masala Fries",
+                  "stars": 4,
+                  "image": "/images/review-kabir.webp",
+                  "imageAlt": "Kabir Malhotra smiling, in a grey sweater"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "RestaurantFaq1": {
+              "id": "faq",
+              "label": "FAQ",
+              "titleTop": "Good to know",
+              "titleAccent": "before you visit",
+              "description": "Answers to what our guests ask most. Anything else? Our team is a quick call away.",
+              "help": {
+                "icon": "PiHeadset",
+                "title": "Planning something special?",
+                "text": "Talk to our events team about menus, décor and group bookings.",
+                "buttonText": "Talk to Our Team",
+                "buttonUrl": "#contact"
+              },
+              "items": [
+                {
+                  "id": "reservation",
+                  "question": "Do I need a reservation?",
+                  "answer": "Walk-ins are always welcome, but we recommend booking for dinner on Friday to Sunday. Tables are held for 15 minutes after your booking time."
+                },
+                {
+                  "id": "vegetarian",
+                  "question": "Do you have vegetarian and vegan dishes?",
+                  "answer": "Yes. Nearly half of our menu is vegetarian, and our chefs can make many dishes vegan or Jain on request. Just let your server know."
+                },
+                {
+                  "id": "allergies",
+                  "question": "Can you cater for allergies?",
+                  "answer": "Our kitchen handles nuts, dairy and gluten, but we take allergies seriously. Tell us when you book and the chef will adapt your dishes."
+                },
+                {
+                  "id": "kids",
+                  "question": "Is Savoura good for families with kids?",
+                  "answer": "Absolutely. We have high chairs, a small kids’ menu and milder versions of our favourites for little ones."
+                },
+                {
+                  "id": "parking",
+                  "question": "Is there parking near the restaurant?",
+                  "answer": "We offer free valet parking every evening from 6pm, and there is a public car park two minutes’ walk away."
+                },
+                {
+                  "id": "groups",
+                  "question": "How do I book for a large group or event?",
+                  "answer": "For groups over 12, use the booking form and pick your occasion. Our events team will call you within a day to plan the menu."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "RestaurantContact1": {
+              "id": "contact",
+              "label": "Reservations",
+              "titleTop": "Save your seat",
+              "titleAccent": "at our table",
+              "description": "Book a table for tonight or plan a celebration. We confirm every booking by phone within an hour.",
+              "info": {
+                "title": "Come and see us"
+              },
+              "form": {
+                "title": "Book a Table",
+                "text": "Pick a date, a time and how many of you are coming."
+              },
+              "image": "/images/contact-dining-room.webp",
+              "imageAlt": "A modern dining room with dark wooden tables, leather booths and golden screens"
+            }
+          }
+        },
+        "Booking": {
+          "variants": {
+            "RestaurantBooking1": {
+              "fields": {
+                "name": {
+                  "placeholder": "Your name",
+                  "icon": "PiUser"
+                },
+                "phone": {
+                  "placeholder": "Phone number",
+                  "icon": "PiPhone"
+                },
+                "email": {
+                  "placeholder": "Email address",
+                  "icon": "PiEnvelopeSimple"
+                },
+                "guests": {
+                  "placeholder": "Guests",
+                  "icon": "PiUsersThree"
+                },
+                "date": {
+                  "placeholder": "Date",
+                  "icon": "PiCalendarBlank"
+                },
+                "time": {
+                  "placeholder": "Time",
+                  "icon": "PiClock"
+                },
+                "occasion": {
+                  "placeholder": "Occasion",
+                  "icon": "PiGift"
+                },
+                "message": {
+                  "placeholder": "Special requests, allergies or seating wishes",
+                  "icon": "PiChatCircleText"
+                }
+              },
+              "guestOptions": [
+                "1 guest",
+                "2 guests",
+                "3 guests",
+                "4 guests",
+                "5 guests",
+                "6 guests",
+                "7 – 12 guests",
+                "More than 12"
+              ],
+              "timeOptions": [
+                "12:30 pm",
+                "1:30 pm",
+                "2:30 pm",
+                "7:00 pm",
+                "7:30 pm",
+                "8:00 pm",
+                "8:30 pm",
+                "9:00 pm",
+                "9:30 pm",
+                "10:00 pm"
+              ],
+              "occasionOptions": [
+                "Casual dining",
+                "Birthday",
+                "Anniversary",
+                "Business meal"
+              ],
+              "button": "Confirm Booking",
+              "sending": "Booking…",
+              "note": "We call to confirm within an hour.",
+              "successTitle": "Thank you, {name}!",
+              "success": "Your table request is in. We will call you within an hour to confirm it.",
+              "closeLabel": "Close message"
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "RestaurantHeader1",
+            "Footer": "common.Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Hero",
+                  "component": "RestaurantHero1"
+                },
+                {
+                  "key": "About",
+                  "component": "RestaurantAbout1"
+                },
+                {
+                  "key": "Menu",
+                  "component": "RestaurantMenu1"
+                },
+                {
+                  "key": "Popular",
+                  "component": "RestaurantPopular1"
+                },
+                {
+                  "key": "Why",
+                  "component": "RestaurantWhy1"
+                },
+                {
+                  "key": "Events",
+                  "component": "RestaurantEvents1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "RestaurantTestimonials1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "RestaurantFaq1"
+                },
+                {
+                  "key": "Contact",
+                  "component": "RestaurantContact1"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: Arial, sans-serif;
+  --font-display: Georgia, serif;
+
+  /* Savoura theme: warm cream pages, deep espresso bands and a glowing saffron accent, like a candle-lit dining room */
+  /* Espresso (the hero, the menu, the events, the footer) and the lines on it */
+  --color-espresso: #1d1510;
+  --color-espresso-line: #45362b;
+  /* Saffron (buttons, the stars, icons on dark), its deep tone for words on cream, light on espresso, pale for tints */
+  --color-saffron: #d68a2e;
+  --color-saffron-deep: #a4611a;
+  --color-saffron-light: #f0c27e;
+  --color-saffron-soft: #f6e2c4;
+  /* Chili and herb green: the "Spicy" and "Veg" tags on the menu */
+  --color-chili: #e07a5f;
+  --color-herb: #9cc08a;
+
+  /* Text */
+  --color-text: #3b2f27;
+  --color-text-soft: #5e4f44;
+  --color-text-muted: #7b6b5f;
+  --color-white: #ffffff;
+  /* cream text on espresso, softer for paragraphs, and faint for lines and chips */
+  --color-cream: #fff6e8;
+  --color-cream-70: rgba(255, 246, 232, 0.72);
+  --color-cream-30: rgba(255, 246, 232, 0.3);
+  --color-cream-12: rgba(255, 246, 232, 0.12);
+
+  /* Backgrounds and borders */
+  --color-bg-main: #f8f1e6;
+  /* warm parchment: the popular dishes, the reviews and the booking */
+  --color-bg-tint: #f0e5d4;
+  --color-bg-card: #fffbf4;
+  /* Shown on both sides of the page when the screen is wider than 1920px (or the browser is zoomed out). */
+  --color-bg-backdrop: #e4d7c3;
+  --color-border: #e6d8c3;
+  --color-border-strong: #d3c0a4;
+
+  /* Shadows and overlays */
+  --color-shadow-strong: rgba(29, 21, 16, 0.28);
+  --color-overlay: rgba(29, 21, 16, 0.6);
+  /* the photo shades: almost solid espresso where text sits, clear where the photo shows */
+  --color-shade: rgba(29, 21, 16, 0.92);
+  --color-shade-soft: rgba(29, 21, 16, 0.45);
+  --color-shade-clear: rgba(29, 21, 16, 0);
+  /* the glow under the saffron buttons and behind the dark cards */
+  --color-shadow-saffron: rgba(214, 138, 46, 0.4);
+  /* the saffron ring around a form field in focus */
+  --color-saffron-ring: rgba(214, 138, 46, 0.2);
+  /* the frosted panels over photos */
+  --color-glass: rgba(29, 21, 16, 0.55);
+}
