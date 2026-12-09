@@ -19,13 +19,13 @@ export const EventsSection = ({ data }: { data?: EventsData }) => {
       <div className="px-4 sm:px-6 md:px-8 lg:px-[7rem]">
         <SectionHeading label={data.label} titleTop={data.titleTop} titleAccent={data.titleAccent} description={data.description} tone="light" />
 
-        <ul className="mt-8 grid gap-4 md:grid-cols-2 md:gap-5 lg:mt-[4.4rem] lg:grid-cols-3 lg:gap-[2.4rem]">
+        <ul className="mt-6 grid gap-4 md:grid-cols-2 md:gap-5 lg:mt-[3.2rem] lg:grid-cols-3 lg:gap-[2.4rem]">
           {data.items.map((item, index) => (
             <li
               key={item.id}
               data-reveal
               data-reveal-delay={index * 90}
-              className={`group relative isolate flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-[1.5rem] border border-[var(--color-espresso-line)] p-5 transition-colors duration-500 hover:border-[var(--color-saffron)] sm:aspect-square sm:p-7 lg:aspect-[4/5.2] lg:rounded-[2.2rem] lg:border-[0.0625rem] lg:p-[3rem] ${
+              className={`group relative isolate flex aspect-[1/1.1] flex-col justify-end overflow-hidden rounded-[1.5rem] border border-[var(--color-espresso-line)] p-5 transition-colors duration-500 hover:border-[var(--color-saffron)] sm:aspect-[5/4.4] sm:p-7 lg:aspect-[4/4.4] lg:rounded-[2.2rem] lg:border-[0.0625rem] lg:p-[3rem] ${
                 // tablets: the first two side by side, the third across the full width
                 index === 2 ? "md:col-span-2 md:aspect-[2/1] lg:col-span-1" : "md:aspect-[4/5]"
               }`}

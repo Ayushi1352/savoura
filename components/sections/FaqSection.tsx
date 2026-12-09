@@ -20,7 +20,7 @@ export const FaqSection = ({ data }: { data?: FaqData }) => {
 
         <div
           data-reveal
-          className="relative isolate mt-3 flex flex-col gap-6 overflow-hidden rounded-[1.5rem] bg-[var(--color-espresso)] p-6 sm:mt-4 sm:p-8 md:flex-row md:items-center md:justify-between lg:mt-[2rem] lg:gap-[4rem] lg:rounded-[2.2rem] lg:px-[4rem] lg:py-[3.2rem]"
+          className="relative isolate mt-3 flex flex-col gap-6 overflow-hidden rounded-[1.5rem] bg-[var(--color-espresso)] p-6 sm:mt-4 sm:p-8 md:flex-row md:items-center md:justify-between lg:mt-[1.6rem] lg:gap-[4rem] lg:rounded-[2.2rem] lg:px-[4rem] lg:py-[2.6rem]"
         >
           <div aria-hidden="true" className="absolute -bottom-24 -right-16 -z-10 size-64 rounded-full bg-[var(--color-shadow-saffron)] blur-3xl lg:size-[32rem] lg:blur-[8rem]" />
           <div className="flex items-center gap-4 lg:gap-[2.2rem]">

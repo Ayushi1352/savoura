@@ -299,7 +299,7 @@
                   "label": "Chef’s pick"
                 }
               ],
-              "note": "All prices in ₹ and inclusive of taxes. Tell us about any allergies and our chefs will adapt your dish.",
+              "note": "All prices in US dollars ($) and inclusive of taxes. Tell us about any allergies and our chefs will adapt your dish.",
               "categories": [
                 {
                   "id": "small-plates",
@@ -312,7 +312,7 @@
                       "id": "samosa",
                       "title": "Smoked Potato Samosa",
                       "text": "Flaky pastry, spiced potato and peas, tamarind & mint chutney.",
-                      "price": "₹249",
+                      "price": "$12",
                       "tags": [
                         "veg"
                       ]
@@ -321,7 +321,7 @@
                       "id": "chaat",
                       "title": "Crispy Spinach Chaat",
                       "text": "Fried baby spinach, sweet yoghurt, date chutney and pomegranate.",
-                      "price": "₹279",
+                      "price": "$14",
                       "tags": [
                         "veg",
                         "chef"
@@ -331,7 +331,7 @@
                       "id": "prawns",
                       "title": "Chilli Garlic Prawns",
                       "text": "Tiger prawns tossed in a wok with red chilli, garlic and curry leaf.",
-                      "price": "₹549",
+                      "price": "$24",
                       "tags": [
                         "spicy"
                       ]
@@ -340,7 +340,7 @@
                       "id": "galouti",
                       "title": "Lamb Galouti Kebab",
                       "text": "Melt-in-the-mouth lamb patties on saffron ulte tawa paratha.",
-                      "price": "₹499",
+                      "price": "$22",
                       "tags": []
                     }
                   ]
@@ -356,7 +356,7 @@
                       "id": "tandoori-chicken",
                       "title": "Tandoori Chicken",
                       "text": "Half chicken in a 24-hour yoghurt and Kashmiri chilli marinade.",
-                      "price": "₹549",
+                      "price": "$26",
                       "tags": [
                         "chef"
                       ]
@@ -365,7 +365,7 @@
                       "id": "paneer-tikka",
                       "title": "Achari Paneer Tikka",
                       "text": "Cottage cheese in pickling spices, peppers and onion, from the tandoor.",
-                      "price": "₹429",
+                      "price": "$19",
                       "tags": [
                         "veg"
                       ]
@@ -374,7 +374,7 @@
                       "id": "seekh",
                       "title": "Mutton Seekh Kebab",
                       "text": "Minced mutton with ginger and green chilli, grilled on skewers.",
-                      "price": "₹529",
+                      "price": "$24",
                       "tags": [
                         "spicy"
                       ]
@@ -383,7 +383,7 @@
                       "id": "fish-tikka",
                       "title": "Ajwain Fish Tikka",
                       "text": "Basa fillet in carom seed and mustard, finished with lemon butter.",
-                      "price": "₹569",
+                      "price": "$27",
                       "tags": []
                     }
                   ]
@@ -399,7 +399,7 @@
                       "id": "butter-chicken",
                       "title": "Wood-fire Butter Chicken",
                       "text": "Smoky tandoori chicken in a silky tomato, butter and fenugreek gravy.",
-                      "price": "₹599",
+                      "price": "$28",
                       "tags": [
                         "chef"
                       ]
@@ -408,14 +408,14 @@
                       "id": "biryani",
                       "title": "Dum Chicken Biryani",
                       "text": "Aged basmati and chicken sealed and slow-cooked with saffron and mint.",
-                      "price": "₹629",
+                      "price": "$29",
                       "tags": []
                     },
                     {
                       "id": "dal",
                       "title": "Dal Savoura",
                       "text": "Black lentils simmered overnight on the embers with cream and butter.",
-                      "price": "₹399",
+                      "price": "$18",
                       "tags": [
                         "veg"
                       ]
@@ -424,7 +424,7 @@
                       "id": "laal-maas",
                       "title": "Laal Maas",
                       "text": "Rajasthani mutton curry with fiery mathania chillies and smoked ghee.",
-                      "price": "₹689",
+                      "price": "$32",
                       "tags": [
                         "spicy"
                       ]
@@ -442,7 +442,7 @@
                       "id": "margherita",
                       "title": "Classic Margherita",
                       "text": "San Marzano tomato, fior di latte, fresh basil and olive oil.",
-                      "price": "₹449",
+                      "price": "$20",
                       "tags": [
                         "veg"
                       ]
@@ -451,7 +451,7 @@
                       "id": "tikka-pizza",
                       "title": "Chicken Tikka Pizza",
                       "text": "Tandoori chicken, pickled onion, green chilli and coriander chutney.",
-                      "price": "₹549",
+                      "price": "$24",
                       "tags": [
                         "chef"
                       ]
@@ -460,7 +460,7 @@
                       "id": "paneer-pizza",
                       "title": "Makhani Paneer Pizza",
                       "text": "Butter masala base, smoked paneer, peppers and fresh mozzarella.",
-                      "price": "₹499",
+                      "price": "$22",
                       "tags": [
                         "veg"
                       ]
@@ -469,7 +469,7 @@
                       "id": "diavola",
                       "title": "Bhut Jolokia Diavola",
                       "text": "Spicy chicken salami, ghost chilli honey and charred peppers.",
-                      "price": "₹579",
+                      "price": "$25",
                       "tags": [
                         "spicy"
                       ]
@@ -487,7 +487,7 @@
                       "id": "kulfi",
                       "title": "Pistachio Malai Kulfi",
                       "text": "Slow-reduced milk with pistachio, rose and a falooda crumb.",
-                      "price": "₹279",
+                      "price": "$11",
                       "tags": [
                         "veg"
                       ]
@@ -496,7 +496,7 @@
                       "id": "gulab-jamun",
                       "title": "Warm Gulab Jamun",
                       "text": "Soft milk dumplings in cardamom syrup with vanilla bean ice cream.",
-                      "price": "₹249",
+                      "price": "$10",
                       "tags": [
                         "veg"
                       ]
@@ -505,7 +505,7 @@
                       "id": "raspberry-cake",
                       "title": "Raspberry Rose Cake",
                       "text": "Sponge layered with rose cream and fresh raspberries.",
-                      "price": "₹329",
+                      "price": "$13",
                       "tags": [
                         "veg",
                         "chef"
@@ -515,7 +515,7 @@
                       "id": "chocolate",
                       "title": "Smoked Chocolate Pot",
                       "text": "Dark chocolate ganache, wood-smoked sea salt and chikki crunch.",
-                      "price": "₹349",
+                      "price": "$14",
                       "tags": [
                         "veg"
                       ]
@@ -533,7 +533,7 @@
                       "id": "smoked-old-fashioned",
                       "title": "Smoked Old Fashioned",
                       "text": "Bourbon, jaggery syrup and orange bitters under oak smoke.",
-                      "price": "₹649",
+                      "price": "$18",
                       "tags": [
                         "chef"
                       ]
@@ -542,14 +542,14 @@
                       "id": "kokum-cooler",
                       "title": "Kokum Cooler",
                       "text": "Kokum, ginger and soda with a pinch of black salt.",
-                      "price": "₹229",
+                      "price": "$8",
                       "tags": []
                     },
                     {
                       "id": "masala-margarita",
                       "title": "Masala Margarita",
                       "text": "Tequila, lime and orange liqueur with a chilli salt rim.",
-                      "price": "₹599",
+                      "price": "$17",
                       "tags": [
                         "spicy"
                       ]
@@ -558,7 +558,7 @@
                       "id": "mango-lassi",
                       "title": "Alphonso Mango Lassi",
                       "text": "Thick yoghurt blended with Alphonso mango and cardamom.",
-                      "price": "₹199",
+                      "price": "$7",
                       "tags": []
                     }
                   ]
@@ -583,7 +583,7 @@
                   "tag": "Most loved",
                   "title": "Ember Steak & Masala Fries",
                   "text": "Grass-fed tenderloin seared over oak, with masala fries and a green peppercorn jus.",
-                  "price": "₹1,149",
+                  "price": "$48",
                   "image": "/images/popular-steak-frites.webp",
                   "imageAlt": "Sliced grilled steak beside crisp fries tossed with herbs on a white plate"
                 },
@@ -592,7 +592,7 @@
                   "tag": "Since day one",
                   "title": "Wood-fire Butter Chicken",
                   "text": "Smoky chicken tikka in our silky makhani gravy with garlic naan.",
-                  "price": "₹599",
+                  "price": "$28",
                   "image": "/images/popular-butter-chicken.webp",
                   "imageAlt": "Butter chicken in a rich orange gravy with a blistered naan on a white plate"
                 },
@@ -601,7 +601,7 @@
                   "tag": "Veg favourite",
                   "title": "Kadhai Paneer",
                   "text": "Paneer, peppers and fresh basil in a hand-pounded kadhai masala.",
-                  "price": "₹479",
+                  "price": "$22",
                   "image": "/images/popular-paneer-tikka.webp",
                   "imageAlt": "Kadhai paneer with peppers and basil leaves in a black iron pan"
                 },
@@ -610,7 +610,7 @@
                   "tag": "Street classic",
                   "title": "Tandoor Pav Bhaji",
                   "text": "Buttery mashed vegetable bhaji with soft pav toasted in the tandoor.",
-                  "price": "₹349",
+                  "price": "$16",
                   "image": "/images/popular-pav-bhaji.webp",
                   "imageAlt": "A ring of soft buttered pav buns around a bowl of spiced bhaji topped with onion"
                 }

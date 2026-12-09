@@ -106,7 +106,7 @@ export const BookingForm = ({ data, events }: { data: BookingFormData; events: E
       onSubmit={submit.onSubmit}
       onInput={submit.onInput}
       aria-busy={submit.sending}
-      className="mt-5 grid gap-3 sm:grid-cols-2 sm:gap-3.5 lg:mt-[2rem] lg:gap-[1.1rem]"
+      className="mt-4 grid gap-3 sm:grid-cols-2 sm:gap-3.5 lg:mt-[1.6rem] lg:gap-[1rem]"
     >
       <Field name="name" field={fields.name} autoComplete="name" />
       <Field name="phone" type="tel" field={fields.phone} autoComplete="tel" />
@@ -122,7 +122,7 @@ export const BookingForm = ({ data, events }: { data: BookingFormData; events: E
 
       <label className="relative flex sm:col-span-2">
         <span className="sr-only">{fields.message.placeholder}</span>
-        <textarea name="message" rows={2} placeholder={fields.message.placeholder} className={`${base} h-24 resize-y py-3 lg:h-[6.4rem] lg:py-[1.1rem]`} />
+        <textarea name="message" rows={2} placeholder={fields.message.placeholder} className={`${base} h-20 resize-y py-3 lg:h-[5.6rem] lg:py-[1.1rem]`} />
         <Icon name={fields.message.icon} className={`${iconClass} top-3.5 lg:top-[1.3rem]`} />
       </label>
 

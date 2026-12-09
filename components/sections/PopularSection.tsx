@@ -18,7 +18,7 @@ const Dish = ({ item, index }: { item: PopularItem; index: number }) => {
     <li
       data-reveal
       data-reveal-delay={index * 90}
-      className={`group relative isolate flex min-h-[20rem] flex-col justify-end overflow-hidden rounded-[1.5rem] p-5 sm:min-h-[22rem] sm:p-6 lg:min-h-0 lg:rounded-[2.2rem] ${
+      className={`group relative isolate flex min-h-[17rem] flex-col justify-end overflow-hidden rounded-[1.5rem] p-5 sm:min-h-[19rem] sm:p-6 lg:min-h-0 lg:rounded-[2.2rem] ${
         large ? "lg:p-[3.6rem]" : "lg:p-[2.6rem]"
       } ${tileClass[index] ?? ""}`}
     >
@@ -82,7 +82,7 @@ export const PopularSection = ({ data }: { data?: PopularData }) => {
           </div>
         </div>
 
-        <ul className="mt-8 grid gap-4 md:grid-cols-2 md:gap-5 lg:mt-[4.4rem] lg:h-[64rem] lg:grid-cols-4 lg:grid-rows-2 lg:gap-[2.4rem]">
+        <ul className="mt-6 grid gap-4 md:grid-cols-2 md:gap-5 lg:mt-[3.2rem] lg:h-[50rem] lg:grid-cols-4 lg:grid-rows-2 lg:gap-[2.4rem]">
           {data.items.map((item, index) => (
             <Dish key={item.id} item={item} index={index} />
           ))}

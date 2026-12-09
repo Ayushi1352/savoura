@@ -28,12 +28,12 @@ export const ContactSection = ({
 
   return (
     <section id={data.id} className="bg-[var(--color-bg-tint)] scroll-mt-16 lg:scroll-mt-[6.4rem] py-[var(--section-gap)]">
-      <div className="grid gap-8 px-4 sm:px-6 md:px-8 lg:grid-cols-[1fr_52rem] lg:gap-x-[4rem] lg:gap-y-[3.6rem] lg:px-[7rem]">
+      <div className="grid gap-6 px-4 sm:px-6 md:px-8 lg:grid-cols-[1fr_52rem] lg:gap-x-[4rem] lg:gap-y-[2.8rem] lg:px-[7rem]">
         <div className="lg:col-span-2">
           <SectionHeading label={data.label} titleTop={data.titleTop} titleAccent={data.titleAccent} description={data.description} />
         </div>
         <div className="min-w-0">
-          <div data-reveal className="h-full rounded-[1.5rem] bg-[var(--color-white)] p-5 shadow-[0_2.4rem_4rem_-2.8rem_var(--color-shadow-strong)] sm:p-7 lg:rounded-[2.2rem] lg:px-[3.4rem] lg:py-[3rem]">
+          <div data-reveal className="h-full rounded-[1.5rem] bg-[var(--color-white)] p-5 shadow-[0_2.4rem_4rem_-2.8rem_var(--color-shadow-strong)] sm:p-7 lg:rounded-[2.2rem] lg:px-[3.4rem] lg:py-[2.4rem]">
             <h3 className="flex items-center gap-3 font-display text-[1.5rem] font-medium leading-tight tracking-[-0.01em] text-[var(--color-espresso)] sm:text-[1.65rem] lg:gap-[1rem] lg:text-[2.2rem]">
               <Icon name="PiCalendarBlank" className="size-6 text-[var(--color-saffron-deep)] lg:size-[2.2rem]" />
               {data.form.title}
@@ -43,7 +43,7 @@ export const ContactSection = ({
           </div>
         </div>
 
-        <div data-reveal className="relative isolate flex min-h-[28rem] flex-col justify-end overflow-hidden rounded-[1.5rem] p-5 sm:p-7 lg:min-h-0 lg:rounded-[2.2rem] lg:p-[3rem]">
+        <div data-reveal className="relative isolate flex min-h-[24rem] flex-col justify-end overflow-hidden rounded-[1.5rem] p-5 sm:p-7 lg:min-h-0 lg:rounded-[2.2rem] lg:p-[3rem]">
           <Image
             src={data.image}
             alt={data.imageAlt}
@@ -78,7 +78,7 @@ export const ContactSection = ({
                   )}
                 </>
               );
-              const row = "group flex items-center gap-4 border-t border-[var(--color-cream-12)] py-3.5 lg:gap-[1.4rem] lg:border-t-[0.0625rem] lg:py-[1.1rem]";
+              const row = "group flex items-center gap-4 border-t border-[var(--color-cream-12)] py-3 lg:gap-[1.4rem] lg:border-t-[0.0625rem] lg:py-[0.9rem]";
               return (
                 <li key={item.id}>
                   {item.url ? (

@@ -15,11 +15,11 @@ export const AboutSection = ({ data }: { data?: AboutData }) => {
 
   return (
     <section id={data.id} className="bg-[var(--color-bg-main)] scroll-mt-16 lg:scroll-mt-[6.4rem] py-[var(--section-gap)]">
-      <div className="grid gap-12 px-4 sm:px-6 md:px-8 lg:grid-cols-[1fr_54rem] lg:items-center lg:gap-[9rem] lg:px-[7rem]">
+      <div className="grid gap-10 px-4 sm:px-6 md:px-8 lg:grid-cols-[1fr_54rem] lg:items-center lg:gap-[9rem] lg:px-[7rem]">
         <div className="min-w-0">
           <SectionHeading label={data.label} titleTop={data.titleTop} titleAccent={data.titleAccent} description={data.description} breakAccent />
 
-          <figure data-reveal className="mt-8 border-l-[3px] border-[var(--color-saffron)] pl-5 lg:mt-[3.6rem] lg:border-l-[0.25rem] lg:pl-[2.4rem]">
+          <figure data-reveal className="mt-6 border-l-[3px] border-[var(--color-saffron)] pl-5 lg:mt-[2.8rem] lg:border-l-[0.25rem] lg:pl-[2.4rem]">
             <blockquote className="font-display text-[1.3rem] italic leading-[1.5] text-[var(--color-espresso)] sm:text-[1.45rem] lg:text-[2.3rem] lg:leading-[3.4rem]">
               “{data.quote.text}”
             </blockquote>
@@ -29,7 +29,7 @@ export const AboutSection = ({ data }: { data?: AboutData }) => {
             </figcaption>
           </figure>
 
-          <dl data-reveal className="mt-9 grid grid-cols-3 border-t border-[var(--color-border-strong)] pt-6 lg:mt-[4rem] lg:border-t-[0.0625rem] lg:pt-[3rem]">
+          <dl data-reveal className="mt-7 grid grid-cols-3 border-t border-[var(--color-border-strong)] pt-5 lg:mt-[3rem] lg:border-t-[0.0625rem] lg:pt-[2.4rem]">
             {data.stats.map((stat, index) => (
               <div
                 key={stat.id}

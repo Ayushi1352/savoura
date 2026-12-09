@@ -32,8 +32,8 @@ export const WhySection = ({ data }: { data?: WhyData }) => {
       <div className="px-4 sm:px-6 md:px-8 lg:px-[7rem]">
         <SectionHeading label={data.label} titleTop={data.titleTop} titleAccent={data.titleAccent} description={data.description} align="center" breakAccent />
 
-        <div className="mt-10 grid gap-10 sm:gap-12 lg:mt-[5rem] lg:grid-cols-[1fr_26rem_1fr] lg:items-center lg:gap-[5rem]">
-          <div data-reveal className="mx-auto w-full max-w-[14rem] sm:max-w-[16rem] lg:order-2 lg:max-w-none">
+        <div className="mt-8 grid gap-8 sm:gap-10 lg:mt-[3.2rem] lg:grid-cols-[1fr_22rem_1fr] lg:items-center lg:gap-[5rem]">
+          <div data-reveal className="mx-auto w-full max-w-[12rem] sm:max-w-[14rem] lg:order-2 lg:max-w-none">
             <div className="rounded-full p-2 outline-dashed outline-2 outline-[var(--color-saffron)] lg:p-[1rem] lg:outline-[0.125rem]">
               <div className="relative aspect-[9/14] overflow-hidden rounded-full">
                 <Image
@@ -48,12 +48,12 @@ export const WhySection = ({ data }: { data?: WhyData }) => {
             </div>
           </div>
 
-          <ul className="grid gap-8 sm:grid-cols-2 lg:order-1 lg:grid-cols-1 lg:gap-[5.6rem]">
+          <ul className="grid gap-6 sm:grid-cols-2 lg:order-1 lg:grid-cols-1 lg:gap-[4.4rem]">
             {data.items.slice(0, half).map((item, index) => (
               <Reason key={item.id} item={item} index={index} mirrored />
             ))}
           </ul>
-          <ul className="-mt-2 grid gap-8 sm:-mt-4 sm:grid-cols-2 lg:order-3 lg:mt-0 lg:grid-cols-1 lg:gap-[5.6rem]">
+          <ul className="-mt-2 grid gap-6 sm:-mt-4 sm:grid-cols-2 lg:order-3 lg:mt-0 lg:grid-cols-1 lg:gap-[4.4rem]">
             {data.items.slice(half).map((item, index) => (
               <Reason key={item.id} item={item} index={index + half} mirrored={false} />
             ))}

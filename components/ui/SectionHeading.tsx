@@ -70,7 +70,7 @@ export const SectionHeading = ({ label, titleTop, titleAccent, description, alig
     <div data-reveal className={center ? "mx-auto flex max-w-[44rem] flex-col items-center text-center lg:max-w-[86rem]" : ""}>
       <SectionLabel label={label} light={light} center={center} />
       <h2
-        className={`mt-4 font-display font-medium tracking-[-0.025em] lg:mt-[1.8rem] ${titleSize} ${light ? "text-[var(--color-cream)]" : "text-[var(--color-espresso)]"}`}
+        className={`mt-3 font-display font-medium tracking-[-0.025em] lg:mt-[1.4rem] ${titleSize} ${light ? "text-[var(--color-cream)]" : "text-[var(--color-espresso)]"}`}
       >
         {titleTop}{" "}
         <span className={`${breakAccent ? "block" : "block lg:inline"} font-normal italic ${light ? "text-[var(--color-saffron-light)]" : "text-[var(--color-saffron-deep)]"}`}>
@@ -79,7 +79,7 @@ export const SectionHeading = ({ label, titleTop, titleAccent, description, alig
       </h2>
       {description && (
         <p
-          className={`mt-4 font-sans lg:mt-[1.6rem] ${introSize} ${center ? "max-w-[40rem] lg:max-w-[64rem]" : "max-w-[40rem] lg:max-w-[58rem]"} ${
+          className={`mt-3 font-sans lg:mt-[1.2rem] ${introSize} ${center ? "max-w-[40rem] lg:max-w-[64rem]" : "max-w-[40rem] lg:max-w-[58rem]"} ${
             light ? "text-[var(--color-cream-70)]" : "text-[var(--color-text-soft)]"
           }`}
         >

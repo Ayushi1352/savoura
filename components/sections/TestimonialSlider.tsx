@@ -24,17 +24,17 @@ export const TestimonialSlider = ({ data }: { data: TestimonialsData }) => {
   const go = (step: number) => setIndex((current) => (current + step + count) % count);
 
   return (
-    <div data-reveal className="mx-auto mt-12 max-w-[56rem] lg:mt-[7rem] lg:max-w-[112rem]">
+    <div data-reveal className="mx-auto mt-10 max-w-[56rem] lg:mt-[5.6rem] lg:max-w-[112rem]">
       <figure
         key={item.id}
         aria-live="polite"
-        className="relative rounded-[1.75rem] bg-[var(--color-bg-card)] px-5 pb-8 pt-12 text-center shadow-[0_2.4rem_4rem_-2.8rem_var(--color-shadow-strong)] transition-[opacity,transform] duration-500 starting:translate-y-2 starting:opacity-0 sm:px-10 sm:pb-10 lg:rounded-[2.8rem] lg:px-[10rem] lg:pb-[4.4rem] lg:pt-[6.4rem]"
+        className="relative rounded-[1.75rem] bg-[var(--color-bg-card)] px-5 pb-7 pt-11 text-center shadow-[0_2.4rem_4rem_-2.8rem_var(--color-shadow-strong)] transition-[opacity,transform] duration-500 starting:translate-y-2 starting:opacity-0 sm:px-10 sm:pb-9 lg:rounded-[2.8rem] lg:px-[10rem] lg:pb-[3.6rem] lg:pt-[5.4rem]"
       >
         <span className="absolute left-1/2 top-0 grid size-14 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-[var(--color-saffron)] text-[var(--color-espresso)] ring-[0.4rem] ring-[var(--color-bg-tint)] lg:size-[7rem] lg:ring-[0.8rem]">
           <Icon name="PiQuotesFill" className="size-6 lg:size-[3rem]" />
         </span>
         <blockquote className="font-display text-[1.2rem] italic leading-[1.6] text-[var(--color-espresso)] sm:text-[1.4rem] lg:text-[2.6rem] lg:leading-[4rem]">“{item.quote}”</blockquote>
-        <figcaption className="mt-6 flex flex-col items-center gap-2 lg:mt-[3rem] lg:gap-[1rem]">
+        <figcaption className="mt-5 flex flex-col items-center gap-2 lg:mt-[2.4rem] lg:gap-[1rem]">
           <Stars count={item.stars} label={fill(data.ratingLabel, { stars: item.stars })} className="size-4 lg:size-[1.6rem]" />
           <span className="font-display text-[1.15rem] font-medium text-[var(--color-espresso)] lg:text-[2rem]">
             {item.name}
@@ -46,7 +46,7 @@ export const TestimonialSlider = ({ data }: { data: TestimonialsData }) => {
         </figcaption>
       </figure>
 
-      <div className="mt-6 flex items-center justify-center gap-3 sm:gap-5 lg:mt-[3.2rem] lg:gap-[2.4rem]">
+      <div className="mt-5 flex items-center justify-center gap-3 sm:gap-5 lg:mt-[2.6rem] lg:gap-[2.4rem]">
         <button type="button" onClick={() => go(-1)} aria-label={data.previousLabel} className={arrowClass}>
           <Icon name="PiArrowLeftBold" className="size-[1.1rem] lg:size-[1.7rem]" />
         </button>

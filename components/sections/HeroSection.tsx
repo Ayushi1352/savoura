@@ -55,7 +55,7 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
       />
       <div aria-hidden="true" className="absolute inset-x-0 bottom-0 -z-10 h-2/5 bg-[linear-gradient(0deg,var(--color-espresso)_0%,var(--color-shade-clear)_100%)]" />
 
-      <div className="px-4 pb-[var(--section-gap)] pt-32 sm:px-6 sm:pt-40 md:px-8 lg:px-[7rem] lg:pt-[17rem]">
+      <div className="px-4 pb-[var(--section-gap)] pt-28 sm:px-6 sm:pt-36 md:px-8 lg:px-[7rem] lg:pt-[14rem]">
         <div className="flex items-end justify-between gap-10 lg:gap-[6rem]">
           <div data-reveal className="min-w-0 max-w-[40rem] lg:max-w-[82rem]">
             <p className="flex items-center gap-2.5 font-sans text-[0.78rem] font-bold uppercase tracking-[0.22em] text-[var(--color-saffron-light)] sm:text-[0.85rem] lg:gap-[1rem] lg:text-[1.15rem]">
@@ -85,13 +85,13 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
           </div>
         </div>
 
-        <ul className="mt-12 grid border-t border-[var(--color-cream-12)] md:grid-cols-3 lg:mt-[7rem] lg:border-t-[0.0625rem]">
+        <ul className="mt-10 grid border-t border-[var(--color-cream-12)] md:grid-cols-3 lg:mt-[5rem] lg:border-t-[0.0625rem]">
           {data.highlights.map((item, index) => (
             <li
               key={item.id}
               data-reveal
               data-reveal-delay={index * 90}
-              className={`flex items-center gap-4 py-5 last:pb-0 md:pb-0 lg:gap-[1.6rem] lg:pt-[3.2rem] ${
+              className={`flex items-center gap-4 py-4 last:pb-0 md:pb-0 lg:gap-[1.6rem] lg:pt-[2.6rem] ${
                 index ? "border-t border-[var(--color-cream-12)] md:border-l md:border-t-0 md:pl-6 lg:border-l-[0.0625rem] lg:pl-[3.6rem]" : "md:pr-6 lg:pr-[3.6rem]"
               }`}
             >
